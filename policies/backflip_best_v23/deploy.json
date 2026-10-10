@@ -1,0 +1,117 @@
+{
+ "variant": "best_v23",
+ "checkpoint": "best_v22 retrained so that it needs no controller torque cap: DAgger distillation of the 500 Hz-capped best_v22 (10/20/28 Nm) into the network, then 200 Isaac PPO iterations under an 80 A pack-current budget (deploy/power_model.py), motor torque 85-100 %, sagged start (runs_isaac/pF/it0200). No tau_cap_push.",
+ "joint_names": [
+  "FL_hip_joint",
+  "FR_hip_joint",
+  "RL_hip_joint",
+  "RR_hip_joint",
+  "FL_thigh_joint",
+  "FR_thigh_joint",
+  "RL_thigh_joint",
+  "RR_thigh_joint",
+  "FL_calf_joint",
+  "FR_calf_joint",
+  "RL_calf_joint",
+  "RR_calf_joint"
+ ],
+ "default_joint_pos": [
+  0.10000000149011612,
+  -0.10000000149011612,
+  0.10000000149011612,
+  -0.10000000149011612,
+  0.800000011920929,
+  0.800000011920929,
+  1.0,
+  1.0,
+  -1.5,
+  -1.5,
+  -1.5,
+  -1.5
+ ],
+ "kp": [
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  60.0,
+  60.0
+ ],
+ "kd": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "action_scale": 0.5,
+ "policy_dt": 0.02,
+ "episode_length_s": 2.0,
+ "t_takeoff": 0.2,
+ "t_flip": 0.733,
+ "obs_layout": [
+  [
+   "ang_vel_b",
+   3,
+   0.25
+  ],
+  [
+   "projected_gravity_b",
+   3,
+   1.0
+  ],
+  [
+   "joint_pos_rel",
+   12,
+   1.0
+  ],
+  [
+   "joint_vel",
+   12,
+   0.05
+  ],
+  [
+   "last_action",
+   12,
+   1.0
+  ],
+  [
+   "phase_sin_cos_lin",
+   3,
+   1.0
+  ]
+ ],
+ "obs_dim": 45,
+ "kp_push": {
+  "t_end": 0.2,
+  "kp": [
+   40.0,
+   40.0,
+   40.0,
+   40.0,
+   40.0,
+   40.0,
+   40.0,
+   40.0,
+   60.0,
+   60.0,
+   60.0,
+   60.0
+  ]
+ },
+ "min_soc": 95,
+ "min_v": 30.0
+}

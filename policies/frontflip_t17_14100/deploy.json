@@ -1,0 +1,147 @@
+{
+ "variant": "frontflip_deploy_t17_14100",
+ "policy_type": "frontflip_mirrored",
+ "checkpoint": "logs/rsl_rl/unitree_go2_frontflip_deploy/2026-10-09_03-12-07_shin17_t30/model_14100.pt",
+ "joint_names": [
+  "FL_hip_joint",
+  "FR_hip_joint",
+  "RL_hip_joint",
+  "RR_hip_joint",
+  "FL_thigh_joint",
+  "FR_thigh_joint",
+  "RL_thigh_joint",
+  "RR_thigh_joint",
+  "FL_calf_joint",
+  "FR_calf_joint",
+  "RL_calf_joint",
+  "RR_calf_joint"
+ ],
+ "default_joint_pos": [
+  0.1,
+  -0.1,
+  0.1,
+  -0.1,
+  0.8,
+  0.8,
+  1.0,
+  1.0,
+  -1.5,
+  -1.5,
+  -1.5,
+  -1.5
+ ],
+ "kp": [
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0
+ ],
+ "kd": [
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "action_scale": 0.25,
+ "action_joints": [
+  "FL_hip_joint",
+  "RL_hip_joint",
+  "FL_thigh_joint",
+  "RL_thigh_joint",
+  "FL_calf_joint",
+  "RL_calf_joint"
+ ],
+ "mirror_signs": [
+  -1.0,
+  -1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "policy_dt": 0.02,
+ "episode_length_s": 2.0,
+ "obs_layout": [
+  [
+   "ang_vel_b",
+   3,
+   1.0
+  ],
+  [
+   "projected_gravity_b",
+   3,
+   1.0
+  ],
+  [
+   "joint_pos_rel",
+   12,
+   1.0
+  ],
+  [
+   "joint_vel",
+   12,
+   1.0
+  ],
+  [
+   "last_action",
+   6,
+   1.0
+  ],
+  [
+   "phase_clock_pi_t_over_2_4_8",
+   6,
+   1.0
+  ]
+ ],
+ "obs_dim": 42,
+ "lin_vel_obs": "none",
+ "tau_cap": null,
+ "_notes": "Exported by export_isaaclab_frontflip.py from logs/rsl_rl/unitree_go2_frontflip_deploy/2026-10-09_03-12-07_shin17_t30/model_14100.pt (deploy.json from ../exported/frontflip_deploy_v24_9199)",
+ "flip_direction": "front",
+ "min_soc": 95,
+ "min_v": 30.0,
+ "stand_kp": [
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0
+ ],
+ "stand_kd": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ]
+}

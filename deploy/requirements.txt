@@ -1,0 +1,6 @@
+numpy
+onnxruntime
+mujoco>=3.1        # sim2sim only
+imageio[ffmpeg]    # sim2sim video only
+# real robot: install unitree_sdk2_python from source (needs cyclonedds 0.10.x):
+#   git clone https://github.com/unitreerobotics/unitree_sdk2_python && pip install -e unitree_sdk2_python

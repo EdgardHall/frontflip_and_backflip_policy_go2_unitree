@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+deploy/flight_logs/
+policies/*/sim2sim.json
+policies/*/bench_frontflip.json
+deploy/*.mp4
