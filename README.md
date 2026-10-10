@@ -9,6 +9,11 @@ Reinforcement-learning policies that make a Unitree Go2 do a <b>front flip</b> a
 trained in Isaac Lab, checked in MuJoCo and <b>flown on the real robot</b> (EPFL, October 2026).
 </p>
 
+<p align="center">
+<b>To our knowledge, these are the first open-source front flip and backflip policies for the Unitree Go2 that
+run on the real robot</b>: trained policy, deploy code and real-flight videos, all in this repository.
+</p>
+
 | Front flip (`frontflip_t17_14100`) | Backflip (`backflip_best_v23`) |
 |:---:|:---:|
 | <img src="media/frontflip.gif" width="400"> | <img src="media/backflip.gif" width="400"> |
